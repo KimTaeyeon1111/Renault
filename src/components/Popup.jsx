@@ -37,6 +37,7 @@ function Popup() {
   ========================= */
 
   const popupLinks = [
+    "https://blog.naver.com/rkmgjgl/224499379133",
     "https://blog.naver.com/rkmgjgl/224462113096",
     "https://blog.naver.com/rkmgjgl/224399921133",
     "https://blog.naver.com/rkmgjgl/224397516294",
@@ -179,14 +180,15 @@ function Popup() {
                 1번 슬라이드
             ========================= */}
 
-             <SwiperSlide>
+            <SwiperSlide>
 
               <img
-                src={img("popup_ex3.png")}
-                alt="필랑트 누아르(블랙) 에디션 출시! 1,000대 한정"
+                src={img("popup_ex4.png")}
+                alt="1등 판매왕 박진영"
               />
 
             </SwiperSlide>
+             
 
 
 
@@ -194,7 +196,22 @@ function Popup() {
                 2번 슬라이드
             ========================= */}
 
-           <SwiperSlide>
+            <SwiperSlide>
+
+              <img
+                src={img("popup_ex3.png")}
+                alt="필랑트 누아르(블랙) 에디션 출시! 1,000대 한정"
+              />
+
+            </SwiperSlide>
+           
+
+
+            {/* =========================
+                3번 슬라이드
+            ========================= */}
+
+             <SwiperSlide>
 
               <img
                 src={img("popup_ex2.png")}
@@ -205,7 +222,7 @@ function Popup() {
 
 
             {/* =========================
-                3번 슬라이드
+                4번 슬라이드
             ========================= */}
 
              <SwiperSlide>
