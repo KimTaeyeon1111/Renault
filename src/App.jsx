@@ -291,20 +291,23 @@ function App() {
                   </p>
 
                   <p className='mainPage_slide_1_right_content_p koleos_paddingBottom'>
-                    ~26.06 생산차량 - <span>250만 원 할인</span></p>
+                    ~26.06 생산차량 - <span>250만 원 할인 or 7년/14km 무상 보증 연장</span></p>
+                  <p className='mainPage_slide_1_right_content_p koleos_paddingBottom'>
+                    <span>+ 엔진 오일 7회 무상 교환권 + 100만 원 할인</span></p>
                   
+
+                  <p className='mainPage_slide_1_right_content_p koleos_paddingBottom'>
+                    26.07 생산 에스프리 알핀 트림 - <span>200만 원 할인 or 7년/14km 무상 보증 연장</span></p>
+                  <p className='mainPage_slide_1_right_content_p koleos_paddingBottom'>
+                    <span>+ 엔진 오일 7회 무상 교환권 + 100만 원 할인</span></p>
+
 
                   <p className='mainPage_slide_1_right_content_p'>
                     26.07~09 생산차량 - <span>100만 원 할인</span></p>
                   
-
-                  <p className='mainPage_slide_1_right_content_p'>
-                    <span style={{ color: "red" }}>26.07 에스프리 알핀 트림은 추가 100만 원 할인</span></p>
                   
                   <p className='mainPage_slide_1_right_content_p' style={{ fontWeight:'600' }}>
-                    26년식 - <span>7년/14만km 무상 보증 연장 혜택 종료</span></p>
-                  <p className='mainPage_slide_1_right_content_p' style={{ fontWeight:'600' }}>
-                    27년식 - <span style={{ color: "red" }}>7년/14만km 무상 보증 연장 혜택 연장</span></p>
+                  <span style={{ color: "red" }}>그랑 콜레오스 7년/14만km 무상 보증 연장 혜택 연장!</span></p>
 
                   <p className='mainPage_slide_1_right_content_strong slide_1_right_strong'>재구매 <span>50만 원 or 100만 원 할인!</span>
                   </p>
@@ -358,7 +361,7 @@ function App() {
 
                   <p className='mainPage_slide_1_right_content_p slide_1_right_content_p_2'>
                     <br />
-                    <strong className='mainPage_slide_1_right_content_strong slide_1_right_strong'>삼성카드로 선수금 결제 시</strong> 최저 <span>2.79%</span>
+                    <strong className='mainPage_slide_1_right_content_strong slide_1_right_strong'>삼성카드로 선수금 결제 시</strong> 최저 <span>3.08%</span>
                   </p>
 
                 </div>
@@ -372,13 +375,21 @@ function App() {
 
           <div className='mainPage_slide_1_right_content_comment'>
 
-            <p>
+            <p style={{marginBottom: '0px'}}>
               <mark>
                 * 혜택 가족 : 본인 / 배우자 / 자녀 (배우자 포함) / 부모 / 배우자의 부모 / 형제, 자매 (배우자 포함) / 배우자의 형제, 자매 (배우자 포함)
-              </mark> <br />
+              </mark> 
+            </p>
+
+            <p>
+              <mark>
+                * 잔가 보장 할부 이용 시 엔진오일 교환권 5회 지급
+              </mark>
             </p>
 
           </div>
+
+        
 
 
           {/* =====================================================
@@ -479,7 +490,7 @@ function App() {
 
                   <p className='mainPage_slide_2_left_content_p slide_2_left_content_p_2'>
                     <br />
-                    <strong className='mainPage_slide_2_left_content_strong slide_2_left_strong slide_2_left_strong_1'>삼성카드로 선수금 결제 시</strong> 최저 <span>2.79%</span>
+                    <strong className='mainPage_slide_2_left_content_strong slide_2_left_strong slide_2_left_strong_1'>삼성카드로 선수금 결제 시</strong> 최저 <span>3.08%</span>
                   </p>
 
                 </div>
@@ -527,26 +538,33 @@ function App() {
           </div>
 
 
+          
+
           <div className='mainPage_slide_2_left_content_comment'>
 
-            <p>
+            <p style={{marginBottom: '0px'}}>
               <mark>
                 * 혜택 가족 : 본인 / 배우자 / 자녀 (배우자 포함) / 부모 / 배우자의 부모 / 형제, 자매 (배우자 포함) / 배우자의 형제, 자매 (배우자 포함)
-              </mark> <br />
+              </mark>
+            </p>
+            <p>
+              <mark>
+                * 잔가 보장 할부 이용 시 엔진오일 교환권 5회 지급
+              </mark>
             </p>
 
           </div>
-
 
           {/* <div className='mainPage_slide_2_left_content_comment_2'>
 
             <p>
               <mark>
-                * 에스프리 알핀, 선수금 1,000만 원 기준 월 40만원!
+                * 잔가 보장 할부 이용 시 엔진오일 교환권 5회 지급
               </mark>
             </p>
 
           </div> */}
+          
 
 
           {/* =====================================================
